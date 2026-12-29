@@ -1,0 +1,14 @@
+GOLDMAN SACHS LOAN RISK ANALYSIS
+================================
+
+Model Accuracy: 73.47%
+
+Classification Report:
+              precision    recall  f1-score   support
+
+  Fully Paid       0.88      0.59      0.71     15273
+ Charged Off       0.27      0.64      0.38      3570
+
+    accuracy                           0.60     18843
+   macro avg       0.57      0.62      0.54     18843
+weighted avg       0.76      0.60      0.65     18843
